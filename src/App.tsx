@@ -91,9 +91,9 @@ function Hero() {
       </nav>
     </FadeIn>
     {menuOpen && <div className="absolute right-5 top-20 z-40 flex flex-col gap-5 rounded-2xl border border-white/15 bg-[#171717] p-6 text-right uppercase tracking-widest md:hidden">{links.map(([label, href]) => <a key={label} href={href} onClick={() => setMenuOpen(false)}>{label}</a>)}</div>}
-    <div className="relative z-0 mt-8 overflow-hidden sm:mt-4 md:-mt-5"><FadeIn delay={.15} y={40}><h1 className="hero-heading whitespace-nowrap text-[14vw] font-black uppercase leading-none tracking-tight sm:text-[15vw] md:text-[16vw] lg:text-[17.5vw]">Hi, i&apos;m jack</h1></FadeIn></div>
+    <div className="relative z-0 mt-8 overflow-hidden sm:mt-4 md:-mt-5"><FadeIn delay={.15} y={40}><h1 className="hero-heading whitespace-nowrap text-[14vw] font-black uppercase leading-none tracking-tight sm:text-[15vw] md:text-[16vw] lg:text-[17.5vw]">Hi, i&apos;m Sahil</h1></FadeIn></div>
     <div className="pointer-events-none absolute left-1/2 top-1/2 z-10 w-[280px] -translate-x-1/2 -translate-y-1/2 sm:bottom-0 sm:top-auto sm:w-[360px] sm:translate-y-0 md:w-[440px] lg:w-[520px]">
-      <FadeIn delay={.6} y={30}><Magnet><img src="https://shrug-person-78902957.figma.site/_components/v2/d24c01ad3a56fc65e942a1f501eb73db42d7cf9a/Rectangle_40443.81459862.png" alt="3D portrait of Jack" className="w-full object-contain" /></Magnet></FadeIn>
+      <FadeIn delay={.6} y={30}><Magnet><img src="https://shrug-person-78902957.figma.site/_components/v2/d24c01ad3a56fc65e942a1f501eb73db42d7cf9a/Rectangle_40443.81459862.png" alt="3D portrait of Sahil" className="w-full object-contain" /></Magnet></FadeIn>
     </div>
     <div className="relative z-20 mt-auto flex items-end justify-between gap-4 pb-7 sm:pb-8 md:pb-10">
       <FadeIn delay={.35} y={20}><p className="max-w-[160px] text-[clamp(.75rem,1.4vw,1.5rem)] font-light uppercase leading-snug tracking-wide text-[#D7E2EA] sm:max-w-[220px] md:max-w-[260px]">A 3D creator driven by crafting striking and unforgettable projects.</p></FadeIn>
@@ -188,7 +188,7 @@ function Projects() {
 function Footer() {
   return <footer id="contact" className="flex flex-col items-start justify-between gap-8 border-t border-white/15 bg-[#0C0C0C] px-6 py-10 sm:flex-row sm:items-end md:px-10">
     <div><p className="mb-2 text-xs uppercase tracking-[.2em] text-white/50">Have a project in mind?</p><a href="mailto:sahilkamal31032011@gmail.com?subject=Portfolio%20Enquiry" className="hero-heading text-4xl font-black uppercase sm:text-6xl">Let's talk.</a></div>
-    <div className="flex flex-col gap-2 text-xs uppercase tracking-widest text-white/60 sm:items-end"><a href="mailto:sahilkamal31032011@gmail.com?subject=Portfolio%20Enquiry" className="hover:text-white">sahilkamal31032011@gmail.com</a><span>© {new Date().getFullYear()} Jack — 3D Creator</span></div>
+    <div className="flex flex-col gap-2 text-xs uppercase tracking-widest text-white/60 sm:items-end"><a href="mailto:sahilkamal31032011@gmail.com?subject=Portfolio%20Enquiry" className="hover:text-white">sahilkamal31032011@gmail.com</a><span>© {new Date().getFullYear()} Sahil — 3D Creator</span></div>
   </footer>
 }
 
