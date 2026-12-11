@@ -57,7 +57,7 @@ function FadeIn({ children, delay = 0, y = 30, x = 0, className = '' }: { childr
 }
 
 function ContactButton() {
-  return <a href="mailto:sahilkamal31032011@gmail.com" className="contact-button inline-flex items-center gap-3 rounded-full px-8 py-3.5 text-xs font-medium uppercase tracking-[.18em] text-white sm:px-10 md:px-12 md:py-4 md:text-base">Contact Me <ArrowUpRight size={17} /></a>
+  return <a href="mailto:sahilkamal31032011@gmail.com?subject=Portfolio%20Enquiry" className="contact-button inline-flex items-center gap-3 rounded-full px-8 py-3.5 text-xs font-medium uppercase tracking-[.18em] text-white sm:px-10 md:px-12 md:py-4 md:text-base">Contact Me <ArrowUpRight size={17} /></a>
 }
 
 function Magnet({ children }: { children: ReactNode }) {
@@ -81,7 +81,7 @@ function Magnet({ children }: { children: ReactNode }) {
 
 function Hero() {
   const [menuOpen, setMenuOpen] = useState(false)
-  const links = [['About', '#about'], ['Price', '#services'], ['Projects', '#projects'], ['Contact', 'mailto:sahilkamal31032011@gmail.com']]
+  const links = [['About', '#about'], ['Price', '#services'], ['Projects', '#projects'], ['Contact', 'mailto:sahilkamal31032011@gmail.com?subject=Portfolio%20Enquiry']]
   return <section className="relative flex min-h-screen flex-col overflow-hidden px-6 md:px-10">
     <FadeIn className="relative z-30" y={-20}>
       <nav className="flex items-center justify-between pt-6 text-sm font-medium uppercase tracking-widest text-[#D7E2EA] md:pt-8 md:text-lg">
@@ -160,7 +160,7 @@ function ProjectCard({ project, index }: { project: typeof projects[number]; ind
       <div className="mb-4 flex items-center gap-3 sm:mb-6 sm:gap-5">
         <span className="hero-heading text-[clamp(2.5rem,7vw,6rem)] font-black leading-none">0{index + 1}</span>
         <div className="min-w-0 flex-1"><p className="text-[10px] uppercase tracking-[.2em] text-white/50 sm:text-xs">{project.type} project</p><h3 className="truncate text-lg font-medium uppercase sm:text-2xl md:text-3xl">{project.name}</h3></div>
-        <a href={project.href || "mailto:sahilkamal31032011@gmail.com?subject=Project%20enquiry"} target={project.href ? "_blank" : undefined} rel={project.href ? "noreferrer" : undefined} className="outline-button hidden items-center gap-2 px-5 py-3 text-xs uppercase tracking-widest sm:inline-flex sm:text-sm">Live Project <ArrowUpRight size={16} /></a>
+        <a href={project.href || "mailto:sahilkamal31032011@gmail.com?subject=Portfolio%20Enquiry?subject=Project%20enquiry"} target={project.href ? "_blank" : undefined} rel={project.href ? "noreferrer" : undefined} className="outline-button hidden items-center gap-2 px-5 py-3 text-xs uppercase tracking-widest sm:inline-flex sm:text-sm">Live Project <ArrowUpRight size={16} /></a>
       </div>
       {project.description && <p className="mb-3 max-w-4xl text-xs leading-relaxed text-white/65 sm:text-sm">{project.description}</p>}
       <div className="grid min-h-0 flex-1 grid-cols-[.8fr_1.2fr] gap-2 sm:gap-3">
@@ -173,7 +173,7 @@ function ProjectCard({ project, index }: { project: typeof projects[number]; ind
           <img src={project.name === 'HalvenMotos' ? 'https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261122_131809_0c1477f1-f13a-4b07-84e4-6ad1f33c15c5.png' : project.images[2]} alt={project.name + ' main preview'} loading="lazy" className={project.name === 'HalvenMotos' ? 'absolute max-w-none' : 'h-full w-full object-cover'} style={project.name === 'HalvenMotos' ? { width: '200%', height: '200%', left: '0', top: '-100%' } : undefined} />
         </div>
       </div>
-      <a href={project.href || "mailto:sahilkamal31032011@gmail.com?subject=Project%20enquiry"} target={project.href ? "_blank" : undefined} rel={project.href ? "noreferrer" : undefined} className="outline-button mt-3 inline-flex w-fit items-center gap-2 px-5 py-2.5 text-[10px] uppercase tracking-widest sm:hidden">Live Project <ArrowUpRight size={14} /></a>
+      <a href={project.href || "mailto:sahilkamal31032011@gmail.com?subject=Portfolio%20Enquiry?subject=Project%20enquiry"} target={project.href ? "_blank" : undefined} rel={project.href ? "noreferrer" : undefined} className="outline-button mt-3 inline-flex w-fit items-center gap-2 px-5 py-2.5 text-[10px] uppercase tracking-widest sm:hidden">Live Project <ArrowUpRight size={14} /></a>
     </motion.article>
   </div>
 }
@@ -187,8 +187,8 @@ function Projects() {
 
 function Footer() {
   return <footer id="contact" className="flex flex-col items-start justify-between gap-8 border-t border-white/15 bg-[#0C0C0C] px-6 py-10 sm:flex-row sm:items-end md:px-10">
-    <div><p className="mb-2 text-xs uppercase tracking-[.2em] text-white/50">Have a project in mind?</p><a href="mailto:sahilkamal31032011@gmail.com" className="hero-heading text-4xl font-black uppercase sm:text-6xl">Let's talk.</a></div>
-    <div className="flex flex-col gap-2 text-xs uppercase tracking-widest text-white/60 sm:items-end"><a href="mailto:sahilkamal31032011@gmail.com" className="hover:text-white">sahilkamal31032011@gmail.com</a><span>© {new Date().getFullYear()} Jack — 3D Creator</span></div>
+    <div><p className="mb-2 text-xs uppercase tracking-[.2em] text-white/50">Have a project in mind?</p><a href="mailto:sahilkamal31032011@gmail.com?subject=Portfolio%20Enquiry" className="hero-heading text-4xl font-black uppercase sm:text-6xl">Let's talk.</a></div>
+    <div className="flex flex-col gap-2 text-xs uppercase tracking-widest text-white/60 sm:items-end"><a href="mailto:sahilkamal31032011@gmail.com?subject=Portfolio%20Enquiry" className="hover:text-white">sahilkamal31032011@gmail.com</a><span>© {new Date().getFullYear()} Jack — 3D Creator</span></div>
   </footer>
 }
 
