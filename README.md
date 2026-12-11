@@ -19,7 +19,7 @@ npm run build
 
 - Update the portrait and decorative image URLs in `src/App.tsx`.
 - Replace the sample project images and names in the `projects` array.
-- Change `hello@example.com` to your contact email.
+- The portfolio links to the public GitHub profile instead of publishing a personal email address.
 - Edit the hero and About copy to match the creator.
 
 The portfolio uses externally hosted image assets, so an internet connection is required for those visuals.
