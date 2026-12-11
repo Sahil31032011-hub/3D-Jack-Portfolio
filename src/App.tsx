@@ -45,13 +45,13 @@ const projects = [
 ]
 
 const services = [
+  [
   ['01', '3D Modeling', 'Creation of detailed objects, characters, or environments tailored to specific needs, ideal for games, products, and visualizations.'],
   ['02', 'Rendering', 'High-quality, photorealistic renders that showcase designs with custom lighting, textures, and materials.'],
   ['03', 'Motion Design', 'Dynamic animations and motion graphics that add energy and storytelling to brands, products, and digital experiences.'],
   ['04', 'Branding', 'Crafting cohesive visual identities — from logos to full brand systems — that communicate a clear and memorable presence.'],
   ['05', 'Web Design', 'Designing clean, modern, and conversion-focused websites with attention to layout, typography, and user experience.'],
 ]
-
 function FadeIn({ children, delay = 0, y = 30, x = 0, className = '' }: { children: ReactNode; delay?: number; y?: number; x?: number; className?: string }) {
   return <motion.div className={className} initial={{ opacity: 0, x, y }} whileInView={{ opacity: 1, x: 0, y: 0 }} viewport={{ once: true, margin: '50px', amount: 0 }} transition={{ duration: .7, delay, ease: [.25, .1, .25, 1] }}>{children}</motion.div>
 }
