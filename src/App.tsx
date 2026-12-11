@@ -45,7 +45,6 @@ const projects = [
 ]
 
 const services = [
-  [
   ['01', '3D Modeling', 'Creation of detailed objects, characters, or environments tailored to specific needs, ideal for games, products, and visualizations.'],
   ['02', 'Rendering', 'High-quality, photorealistic renders that showcase designs with custom lighting, textures, and materials.'],
   ['03', 'Motion Design', 'Dynamic animations and motion graphics that add energy and storytelling to brands, products, and digital experiences.'],
