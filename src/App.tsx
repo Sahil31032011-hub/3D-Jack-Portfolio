@@ -164,8 +164,14 @@ function ProjectCard({ project, index }: { project: typeof projects[number]; ind
       </div>
       {project.description && <p className="mb-3 max-w-4xl text-xs leading-relaxed text-white/65 sm:text-sm">{project.description}</p>}
       <div className="grid min-h-0 flex-1 grid-cols-[.8fr_1.2fr] gap-2 sm:gap-3">
-        <div className="flex min-h-0 flex-col gap-2 sm:gap-3"><img src={project.images[0]} alt={project.name + ' preview one'} loading="lazy" className="h-[42%] min-h-0 w-full rounded-[22px] object-cover sm:rounded-[35px] md:rounded-[45px]" /><img src={project.images[1]} alt={project.name + ' preview two'} loading="lazy" className="min-h-0 flex-1 w-full rounded-[22px] object-cover sm:rounded-[35px] md:rounded-[45px]" /></div>
-        <img src={project.images[2]} alt={project.name + ' main preview'} loading="lazy" className="h-full min-h-0 w-full rounded-[22px] object-cover sm:rounded-[35px] md:rounded-[45px]" />
+        <div className="flex min-h-0 flex-col gap-2 sm:gap-3">
+          {[0, 1].map((imageIndex) => <div key={imageIndex} className={`relative min-h-0 w-full overflow-hidden rounded-[22px] sm:rounded-[35px] md:rounded-[45px] ${imageIndex === 0 ? 'h-[42%]' : 'flex-1'}`}>
+            <img src={project.name === 'HalvenMotos' ? 'https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261122_131809_0c1477f1-f13a-4b07-84e4-6ad1f33c15c5.png' : project.images[imageIndex]} alt={project.name + ' preview ' + (imageIndex + 1)} loading="lazy" className={project.name === 'HalvenMotos' ? 'absolute max-w-none' : 'h-full w-full object-cover'} style={project.name === 'HalvenMotos' ? { width: '200%', height: '200%', left: imageIndex === 1 ? '-100%' : '0', top: '0' } : undefined} />
+          </div>)}
+        </div>
+        <div className="relative min-h-0 overflow-hidden rounded-[22px] sm:rounded-[35px] md:rounded-[45px]">
+          <img src={project.name === 'HalvenMotos' ? 'https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261122_131809_0c1477f1-f13a-4b07-84e4-6ad1f33c15c5.png' : project.images[2]} alt={project.name + ' main preview'} loading="lazy" className={project.name === 'HalvenMotos' ? 'absolute max-w-none' : 'h-full w-full object-cover'} style={project.name === 'HalvenMotos' ? { width: '200%', height: '200%', left: '0', top: '-100%' } : undefined} />
+        </div>
       </div>
       <a href={project.href || "mailto:sahilkamal31032011@gmail.com?subject=Project%20enquiry"} target={project.href ? "_blank" : undefined} rel={project.href ? "noreferrer" : undefined} className="outline-button mt-3 inline-flex w-fit items-center gap-2 px-5 py-2.5 text-[10px] uppercase tracking-widest sm:hidden">Live Project <ArrowUpRight size={14} /></a>
     </motion.article>
