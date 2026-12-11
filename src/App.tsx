@@ -27,10 +27,10 @@ const marqueeImages = [
 ]
 
 const projects = [
-  { name: 'Nextlevel Studio', type: 'Client', images: [
-    'https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055344_5eff02e0-87a5-41ce-b64f-eb08da8f33db.png&w=1280&q=85',
-    'https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055431_11d841fd-8b41-46a5-82e4-b04f2407a7d8.png&w=1280&q=85',
-    'https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055451_e317bf2d-28d4-48cc-86b0-6f72f25b6327.png&w=1280&q=85',
+  { name: 'Frame Gallery', type: 'Interactive 3D', href: 'https://sahil31032011-hub.github.io/Frame-Gallery/', description: 'An interactive 3D art gallery where visitors can explore a virtual exhibition, view citrus-inspired prints, and discover artwork details. Built with Three.js, HTML, CSS, and JavaScript.', images: [
+    'https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261120_071134_02d2d6ba-ed91-4c3f-87c4-1354b61b5882.png&w=1280&q=85',
+    'https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261120_071134_02d2d6ba-ed91-4c3f-87c4-1354b61b5882.png&w=1280&q=85',
+    'https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261120_071134_02d2d6ba-ed91-4c3f-87c4-1354b61b5882.png&w=1280&q=85',
   ]},
   { name: 'Aura Brand Identity', type: 'Personal', images: [
     'https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055654_911201c5-36d9-4bc6-bac7-331adfce159f.png&w=1280&q=85',
@@ -160,13 +160,14 @@ function ProjectCard({ project, index }: { project: typeof projects[number]; ind
       <div className="mb-4 flex items-center gap-3 sm:mb-6 sm:gap-5">
         <span className="hero-heading text-[clamp(2.5rem,7vw,6rem)] font-black leading-none">0{index + 1}</span>
         <div className="min-w-0 flex-1"><p className="text-[10px] uppercase tracking-[.2em] text-white/50 sm:text-xs">{project.type} project</p><h3 className="truncate text-lg font-medium uppercase sm:text-2xl md:text-3xl">{project.name}</h3></div>
-        <a href="mailto:hello@example.com?subject=Project%20enquiry" className="outline-button hidden items-center gap-2 px-5 py-3 text-xs uppercase tracking-widest sm:inline-flex sm:text-sm">Live Project <ArrowUpRight size={16} /></a>
+        <a href={project.href || "mailto:hello@example.com?subject=Project%20enquiry"} target={project.href ? "_blank" : undefined} rel={project.href ? "noreferrer" : undefined} className="outline-button hidden items-center gap-2 px-5 py-3 text-xs uppercase tracking-widest sm:inline-flex sm:text-sm">Live Project <ArrowUpRight size={16} /></a>
       </div>
+      {project.description && <p className="mb-3 max-w-4xl text-xs leading-relaxed text-white/65 sm:text-sm">{project.description}</p>}
       <div className="grid min-h-0 flex-1 grid-cols-[.8fr_1.2fr] gap-2 sm:gap-3">
         <div className="flex min-h-0 flex-col gap-2 sm:gap-3"><img src={project.images[0]} alt={project.name + ' preview one'} loading="lazy" className="h-[42%] min-h-0 w-full rounded-[22px] object-cover sm:rounded-[35px] md:rounded-[45px]" /><img src={project.images[1]} alt={project.name + ' preview two'} loading="lazy" className="min-h-0 flex-1 w-full rounded-[22px] object-cover sm:rounded-[35px] md:rounded-[45px]" /></div>
         <img src={project.images[2]} alt={project.name + ' main preview'} loading="lazy" className="h-full min-h-0 w-full rounded-[22px] object-cover sm:rounded-[35px] md:rounded-[45px]" />
       </div>
-      <a href="mailto:hello@example.com?subject=Project%20enquiry" className="outline-button mt-3 inline-flex w-fit items-center gap-2 px-5 py-2.5 text-[10px] uppercase tracking-widest sm:hidden">Live Project <ArrowUpRight size={14} /></a>
+      <a href={project.href || "mailto:hello@example.com?subject=Project%20enquiry"} target={project.href ? "_blank" : undefined} rel={project.href ? "noreferrer" : undefined} className="outline-button mt-3 inline-flex w-fit items-center gap-2 px-5 py-2.5 text-[10px] uppercase tracking-widest sm:hidden">Live Project <ArrowUpRight size={14} /></a>
     </motion.article>
   </div>
 }
