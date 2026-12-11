@@ -60,7 +60,7 @@ function ContactButton() {
   return <a href="mailto:hello@example.com" className="contact-button inline-flex items-center gap-3 rounded-full px-8 py-3.5 text-xs font-medium uppercase tracking-[.18em] text-white sm:px-10 md:px-12 md:py-4 md:text-base">Contact Me <ArrowUpRight size={17} /></a>
 }
 
-function Magnet({ children }: { children: React.ReactNode }) {
+function Magnet({ children }: { children: ReactNode }) {
   const ref = useRef<HTMLDivElement>(null)
   const [offset, setOffset] = useState({ x: 0, y: 0 })
   useEffect(() => {
