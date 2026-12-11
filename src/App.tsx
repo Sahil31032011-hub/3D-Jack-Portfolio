@@ -37,10 +37,10 @@ const projects = [
     'https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261206_071531_25726926-dfbe-42fd-9a1b-4d359b7cbfd6.png&w=1280&q=85',
     'https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261206_064931_d6df0d15-119a-4b3c-92ab-fa3f5edaa476.png&w=1280&q=85',
   ]},
-  { name: 'Solaris Digital', type: 'Client', images: [
-    'https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055759_963cfb0b-4bd1-4b0f-9d0a-09bd6cf95b2f.png&w=1280&q=85',
-    'https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_060108_438f781a-9846-4dcc-89ab-c4e6cb830f5b.png&w=1280&q=85',
-    'https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055818_9d062121-ad7e-46b9-999a-1a6a692ef1ee.png&w=1280&q=85',
+  { name: 'HalvenMotos', type: 'Superbike Brand Concept', href: 'https://sahil31032011-hub.github.io/HALVENMOTOS/', description: 'A cinematic superbike concept showcase with a WebGL-rendered motorcycle, four interactive paint finishes, colour-selection controls, animated transitions, and responsive layouts. Includes a specifications panel and concept enquiry interface. Built with HTML, CSS, and JavaScript. Motorcycle specifications and performance figures are illustrative demo content.', images: [
+    'https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261206_111544_6033edfa-72b6-4565-bea5-98af606a7577.png&w=1280&q=85',
+    'https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261206_071531_25726926-dfbe-42fd-9a1b-4d359b7cbfd6.png&w=1280&q=85',
+    'https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261206_064931_d6df0d15-119a-4b3c-92ab-fa3f5edaa476.png&w=1280&q=85',
   ]},
 ]
 
