@@ -186,7 +186,7 @@ function Projects() {
 
 function Footer() {
   return <footer id="contact" className="flex flex-col items-start justify-between gap-8 border-t border-white/15 bg-[#0C0C0C] px-6 py-10 sm:flex-row sm:items-end md:px-10">
-    <div><p className="mb-2 text-xs uppercase tracking-[.2em] text-white/50">Have a project in mind?</p><a href="mailto:sahilkamal31032011@gmail.com?subject=Portfolio%20Enquiry" className="hero-heading text-4xl font-black uppercase sm:text-6xl">Let's talk.</a></div>
+    <div><p className="mb-2 text-xs uppercase tracking-[.2em] text-white/50">Have a project in mind?</p><a href="https://mail.google.com/mail/?view=cm&fs=1&to=sahilkamal31032011@gmail.com&su=Portfolio%20Enquiry" target="_blank" rel="noreferrer" className="hero-heading text-4xl font-black uppercase sm:text-6xl">Let's talk.</a></div>
     <div className="flex flex-col gap-2 text-xs uppercase tracking-widest text-white/60 sm:items-end"><a href="mailto:sahilkamal31032011@gmail.com?subject=Portfolio%20Enquiry" className="hover:text-white">sahilkamal31032011@gmail.com</a><span>© {new Date().getFullYear()} Sahil — 3D Creator</span></div>
   </footer>
 }
